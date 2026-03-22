@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxa Tech - Detailed Infographic Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Hind+Siliguri:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Hind Siliguri', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .infographic-container {
+            width: 100%;
+            max-width: 900px;
+            background: #000;
+            border: 1px solid #1a1a1a;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 50px 100px -20px rgba(0,0,0,1);
+            border-radius: 20px;
+        }
+
+        .red-glow {
+            position: absolute;
+            background: radial-gradient(circle, rgba(225, 45, 45, 0.12) 0%, rgba(0,0,0,0) 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .dot-grid {
+            background-image: radial-gradient(rgba(225, 45, 45, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+
+        .feature-item i {
+            margin-top: 4px;
+        }
+
+        .feature-item:last-child {
+            border-bottom: none;
+        }
+
+        .price-tag {
+            background: linear-gradient(90deg, #e12d2d, #991b1b);
+            clip-path: polygon(5% 0%, 100% 0%, 95% 100%, 0% 100%);
+        }
+
+        .bonus-card {
+            background: linear-gradient(180deg, rgba(225, 45, 45, 0.1) 0%, rgba(0, 0, 0, 0) 100%);
+            border: 1px solid rgba(225, 45, 45, 0.2);
+        }
+
+        /* Mobile specific adjustments */
+        @media (max-width: 640px) {
+            .dot-grid {
+                background-size: 15px 15px;
+            }
+            h1 {
+                font-size: 2.5rem !important;
+            }
+            .package-title {
+                font-size: 1.5rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="infographic-container p-5 md:p-12 dot-grid">
+        <!-- Decoration -->
+        <div class="red-glow w-[300px] md:w-[600px] h-[300px] md:h-[600px] -top-10 md:-top-20 -left-10 md:-left-20"></div>
+
+        <!-- Header -->
+        <div class="relative z-10 flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
+            <div class="flex items-center gap-4">
+                <div class="bg-[#e12d2d] text-white w-10 h-10 md:w-12 md:h-12 rounded-xl flex items-center justify-center font-black italic text-xl md:text-2xl shadow-[0_0_20px_rgba(225,45,45,0.4)]">G</div>
+                <div>
+                    <h2 class="text-xl md:text-2xl font-black uppercase tracking-tighter leading-none text-center md:text-left">GALAXA<span class="text-[#e12d2d]">TECH</span></h2>
+                    <p class="text-[8px] md:text-[9px] font-bold text-slate-500 uppercase tracking-[0.3em] md:tracking-[0.4em] mt-1 text-center md:text-left">Premium Digital Solutions</p>
+                </div>
+            </div>
+            <div class="px-4 py-1.5 border border-white/10 bg-white/5 rounded-full">
+                <span class="text-[8px] md:text-[10px] font-black uppercase tracking-widest text-[#e12d2d]">Exclusive Project Proposal</span>
+            </div>
+        </div>
+
+        <!-- Intro -->
+        <div class="relative z-10 text-center mb-10 md:mb-16">
+            <h1 class="text-4xl md:text-7xl font-black italic uppercase tracking-tighter mb-3">WEBSITE <span class="text-[#e12d2d]">PACKAGES</span></h1>
+            <div class="w-16 md:w-24 h-1 bg-[#e12d2d] mx-auto mb-4"></div>
+            <p class="text-slate-400 text-xs md:text-sm max-w-xl mx-auto font-medium leading-relaxed italic px-2">
+                আপনার ব্যবসার ধরণ অনুযায়ী সেরা সার্ভিসটি বেছে নিন
+            </p>
+        </div>
+
+        <!-- Two Main Packages -->
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 mb-10 md:mb-12">
+            
+            <!-- Box 1: Basic -->
+            <div class="bg-[#050505] border border-white/5 rounded-[30px] md:rounded-[40px] p-6 md:p-8 relative flex flex-col hover:border-slate-700 transition-colors">
+                <div class="mb-6 md:mb-8 text-center md:text-left">
+                    <span class="text-[9px] font-black text-slate-500 uppercase tracking-widest mb-1 block">Level 01</span>
+                    <h3 class="package-title text-2xl md:text-3xl font-black italic uppercase tracking-tighter">বেসিক প্যাক</h3>
+                </div>
+
+                <div class="space-y-0.5 mb-8 flex-grow">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">৫টি কাস্টম ডিজাইন পেজ</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">৩টি ভাষা (AR / EN / BN)</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">Photo Hero + Basic Animations</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">সার্ভিস সেকশন + গ্যালারি</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">WhatsApp ফ্লোটিং বাটন</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-square-check text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-slate-300 leading-snug">Mobile Responsive Layout</span>
+                    </div>
+                </div>
+
+                <div class="mt-auto pt-6 md:pt-8 border-t border-white/5 flex items-center justify-between">
+                    <div>
+                        <div class="text-[9px] font-black text-slate-500 uppercase">বাজেট</div>
+                        <div class="text-2xl md:text-3xl font-black italic">৳ ১০,০০০</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-[9px] font-black text-[#e12d2d] uppercase">ডেলিভারি</div>
+                        <div class="text-lg md:text-xl font-black italic">১০ দিন</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 2: Premium -->
+            <div class="bg-[#050505] border-2 border-[#e12d2d] rounded-[30px] md:rounded-[40px] p-6 md:p-8 relative flex flex-col shadow-[0_0_40px_rgba(225,45,45,0.1)]">
+                <div class="absolute -top-3 md:-top-4 right-4 md:right-8 price-tag px-4 md:px-6 py-1 text-[8px] md:text-[10px] font-black uppercase tracking-widest text-white">
+                    Highly Recommended
+                </div>
+                
+                <div class="mb-6 md:mb-8 text-center md:text-left">
+                    <span class="text-[9px] font-black text-[#e12d2d] uppercase tracking-widest mb-1 block">Level 02</span>
+                    <h3 class="package-title text-2xl md:text-3xl font-black italic uppercase tracking-tighter">প্রিমিয়াম প্যাক</h3>
+                </div>
+
+                <div class="space-y-0.5 mb-8 flex-grow">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">৮টি পেজ (+ Projects, FAQ, Review)</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">৩টি ভাষা (AR / EN / BN)</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">Video Cinematic Hero Section</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">Parallax + Smooth Scroll UI</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">Branded Loading Screen</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">Filterable Portfolio + Slider</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star text-[#e12d2d]"></i>
+                        <span class="text-sm font-bold text-white leading-snug">Glassmorphism Navbar UI</span>
+                    </div>
+                </div>
+
+                <div class="mt-auto pt-6 md:pt-8 border-t border-white/5 flex items-center justify-between">
+                    <div>
+                        <div class="text-[9px] font-black text-[#e12d2d] uppercase">বাজেট</div>
+                        <div class="text-2xl md:text-3xl font-black italic">৳ ১৫,০০০</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-[9px] font-black text-[#e12d2d] uppercase">ডেলিভারি</div>
+                        <div class="text-lg md:text-xl font-black italic">১৮ দিন</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Combined Bonus Section -->
+        <div class="relative z-10 mb-10 md:mb-16">
+            <div class="text-center mb-6 md:mb-8">
+                <span class="inline-block px-3 py-1 rounded-full bg-[#e12d2d]/10 text-[#e12d2d] text-[8px] md:text-[10px] font-black uppercase tracking-widest mb-2 border border-[#e12d2d]/20">Limited Time Offer</span>
+                <h4 class="text-xl md:text-2xl font-black italic uppercase tracking-tighter">উভয় প্যাকেজের সাথে <span class="text-[#e12d2d]">পাচ্ছেন একদম ফ্রি:</span></h4>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+                <div class="bonus-card p-4 md:p-6 rounded-2xl md:rounded-3xl text-center">
+                    <i class="fa-solid fa-magnifying-glass text-[#e12d2d] mb-2 md:mb-3 block text-xl md:text-2xl"></i>
+                    <div class="text-[11px] md:text-sm font-black italic uppercase">Basic SEO Setup</div>
+                    <div class="text-[7px] md:text-[9px] font-bold text-slate-500 uppercase mt-1 md:mt-2 tracking-tighter">Google Search Visibility</div>
+                </div>
+                <div class="bonus-card p-4 md:p-6 rounded-2xl md:rounded-3xl text-center">
+                    <i class="fa-solid fa-screwdriver-wrench text-[#e12d2d] mb-2 md:mb-3 block text-xl md:text-2xl"></i>
+                    <div class="text-[11px] md:text-sm font-black italic uppercase">1 Month Maintenance</div>
+                    <div class="text-[7px] md:text-[9px] font-bold text-slate-500 uppercase mt-1 md:mt-2 tracking-tighter">Free Technical Support</div>
+                </div>
+                <div class="bonus-card p-4 md:p-6 rounded-2xl md:rounded-3xl text-center">
+                    <i class="fa-solid fa-shield-halved text-[#e12d2d] mb-2 md:mb-3 block text-xl md:text-2xl"></i>
+                    <div class="text-[11px] md:text-sm font-black italic uppercase">SSL Security</div>
+                    <div class="text-[7px] md:text-[9px] font-bold text-slate-500 uppercase mt-1 md:mt-2 tracking-tighter">Encrypted Connection</div>
+                </div>
+                <div class="bonus-card p-4 md:p-6 rounded-2xl md:rounded-3xl text-center">
+                    <i class="fa-solid fa-rocket text-[#e12d2d] mb-2 md:mb-3 block text-xl md:text-2xl"></i>
+                    <div class="text-[11px] md:text-sm font-black italic uppercase">Speed Optimization</div>
+                    <div class="text-[7px] md:text-[9px] font-bold text-slate-500 uppercase mt-1 md:mt-2 tracking-tighter">Fast Loading Time</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="relative z-10 flex flex-col md:flex-row justify-between items-center pt-8 md:pt-10 border-t border-white/10 gap-6">
+            <div class="text-center md:text-left">
+                <p class="text-[8px] md:text-[10px] font-black text-slate-500 uppercase tracking-[0.2em] md:tracking-[0.3em] mb-1 md:mb-2">Build your digital empire with</p>
+                <p class="text-lg md:text-xl font-black italic uppercase tracking-tighter">GALAXA TECH SOLUTIONS</p>
+            </div>
+            <div class="flex items-center gap-4 md:gap-6">
+                <div class="flex flex-col items-end">
+                    <p class="text-[8px] md:text-[9px] font-black text-[#e12d2d] uppercase tracking-widest leading-none mb-1">WhatsApp Us Now</p>
+                    <a href="https://wa.me/8801959209103" target="_blank" class="text-xs md:text-sm font-black italic hover:text-[#e12d2d] transition-colors tracking-wide">+880 1959 209103</a>
+                </div>
+                <a href="https://wa.me/8801959209103" target="_blank" class="w-10 h-10 md:w-12 md:h-12 rounded-xl md:rounded-2xl bg-[#e12d2d] flex items-center justify-center text-white shadow-xl shadow-[#e12d2d]/30 border border-white/10 hover:scale-110 transition-transform">
+                    <i class="fa-brands fa-whatsapp text-xl md:text-2xl"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Graphic Border -->
+        <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#e12d2d] to-transparent"></div>
+    </div>
+
+</body>
+</html>
